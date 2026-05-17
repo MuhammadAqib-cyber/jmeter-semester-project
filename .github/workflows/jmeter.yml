@@ -1,4 +1,4 @@
-
+ 
 name: JMeter Performance Tests
 
 on:
@@ -33,7 +33,7 @@ jobs:
             -e -o reports/
 
       - name: Upload HTML Report as Artifact
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         if: always()
         with:
           name: jmeter-report
